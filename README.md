@@ -1,6 +1,6 @@
 # 🌟 Hey there, I'm **Rahul Dusane**! 👋  
 
-🎓 **Aspiring IT Professional | Semester 4 B.Sc. IT**  
+🎓 **Aspiring IT Professional | Semester 5 B.Sc. IT**  
 💡 **Innovating, Learning, and Growing Every Day**  
 
 ---
