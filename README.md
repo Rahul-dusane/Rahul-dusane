@@ -115,24 +115,37 @@ Delete any row you don't need. Do not leave placeholders in the published profil
 
 ---
 
+
 ## GitHub activity
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Rahul-dusane&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="GitHub stats" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul-dusane&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top languages" width="100%" />
-    </td>
-  </tr>
-</table>
+  <a href="https://github.com/Rahul-dusane">
+    <img
+      height="180"
+      src="https://github-readme-stats.vercel.app/api?username=Rahul-dusane&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27"
+      alt="GitHub Statistics"
+    />
+  </a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rahul-dusane&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <a href="https://github.com/Rahul-dusane">
+    <img
+      height="180"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul-dusane&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27"
+      alt="Top Languages"
+    />
+  </a>
+
+  <br />
+
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Rahul-dusane&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true"
+    alt="GitHub Contribution Activity Graph"
+  />
 
 </div>
+
 
 ---
 
