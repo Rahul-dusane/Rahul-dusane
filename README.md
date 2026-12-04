@@ -1,12 +1,24 @@
-<div align="center">
+ <div align="center">
 
 Hi, I'm Rahul Dusane
 
-<a href="https://github.com/Rahul-dusane">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=560&height=40&lines=Frontend+Developer;React.js+%26+JavaScript;Node.js+%26+Express.js;Building+modern+web+applications" alt="Frontend Developer | React.js | Node.js | Express.js" /> </a>
+<a href="https://github.com/Rahul-dusane">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=560&height=40&lines=Frontend+Developer;React.js+%26+JavaScript;Node.js+%26+Express.js;Building+modern+web+applications" alt="Frontend Developer | React.js | Node.js | Express.js" />
+</a>
 
-<p>   M.Sc. Computer Science student at Indira University, Pune.<br />   I build modern web applications with React on the frontend and Node.js and Express on the backend. </p>
+<p>
+  M.Sc. Computer Science student at Indira University, Pune.<br />
+  I build modern web applications with React on the frontend and Node.js and Express on the backend.
+</p>
 
-<p>   <a href="https://linkedin.com/in/rahul-dusane-b66718301">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />   </a>   <a href="mailto:rahuldusane8140@gmail.com">     <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Email" />   </a> </p>
+<p>
+  <a href="https://linkedin.com/in/rahul-dusane-b66718301">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rahuldusane8140@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Email" />
+  </a>
+</p>
 
 </div>
 
@@ -18,7 +30,8 @@ During my 6-month frontend internship at Lefpro Technologies, I worked on the da
 
 I focus on reusable components, readable code, responsive layouts, and creating reliable user experiences.
 
-<details> <summary><b>Internship details: Frontend Developer Intern — Lefpro Technologies (6 months)</b></summary>
+<details>
+<summary><b>Internship details: Frontend Developer Intern — Lefpro Technologies (6 months)</b></summary>
 
 <br />
 
@@ -51,33 +64,36 @@ UI Libraries & Form Management
 
 State Management & API Integration
 
-<p>   <img src="https://skillicons.dev/icons?i=redux&theme=dark" alt="Redux" />   <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />   <img src="https://img.shields.io/badge/Axios-671DDF?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />   <img src="https://img.shields.io/badge/REST_APIs-0A7EA4?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" /> </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=redux&theme=dark" alt="Redux" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/Axios-671DDF?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/REST_APIs-0A7EA4?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+</p>
 
 Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js" />
-</p>
+<p>   <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js" /> </p>
 
 Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/NoSQL-4EA94B?style=for-the-badge&logo=databricks&logoColor=white" alt="NoSQL" />
-</p>
+<p>   <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />   <img src="https://img.shields.io/badge/NoSQL-4EA94B?style=for-the-badge&logo=databricks&logoColor=white" alt="NoSQL" /> </p>
 
 Tools & Development Environment
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode&theme=dark" alt="Git, GitHub, Docker, Figma and VS Code" />
-</p>
+<p>   <img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode&theme=dark" alt="Git, GitHub, Docker, Figma and VS Code" /> </p>
 
 GitHub activity
 
 <div align="center">
 
-  <a href="https://github.com/Rahul-dusane">     <img       src="./profile-3d-contrib/profile-night-rainbow.svg"       alt="3D GitHub contribution calendar"       width="100%"     />   </a>
+  <h3>GitHub Statistics</h3>
+
+  <a href="https://github.com/Rahul-dusane">     <img       src="https://streak-stats.demolab.com?user=Rahul-dusane&theme=radical&hide_border=true&border_radius=10&date_format=M%20j%5B%2C%20Y%5D&timezone=Asia%2FKolkata"       alt="GitHub Contributions and Streak Statistics"       width="75%"     />   </a>
+
+<br /><br />
+
+  <a href="https://github.com/Rahul-dusane">     <img       src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rahul-dusane&theme=github_dark"       alt="GitHub Profile Summary and Contribution Activity"       width="100%"     />   </a>
 
 </div>
 
